@@ -4,7 +4,7 @@
 
 **Live app: [cash-crypt.vercel.app](https://cash-crypt.vercel.app)** — try the demo crypt, no sign-up.
 
-**Demo video:** coming soon.
+**Demo video:** [youtu.be/mNRMURzRXD0](https://youtu.be/mNRMURzRXD0)
 
 CashCrypt is a local-first personal finance web app where your financial health is reflected as a living, decaying haunted house. Debt crumbles the walls. Recurring subscriptions shamble through the basement as zombies. Small daily expenses swarm as ghosts — and when they pile up, they merge into a monster. Pay your debts and cancel your subscriptions to bring the light back.
 
