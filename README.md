@@ -239,6 +239,8 @@ CashCrypt stores your data exclusively in your browser. Nothing is ever sent to 
 - **[Framer Motion](https://www.framer.com/motion/)** (MIT) and **[Dexie](https://dexie.org)** (Apache-2.0).
 - **Reference image.** The image in `.kiro/specs/house-scene/references/` was generated with Google Gemini and used only as a style reference for the house art. It is not shipped in the app, and all SVG art is drawn in the repository.
 - **Demo data.** All names, amounts and subscriptions in the demo crypt are fictional.
+- **Demo video music.** The intro is an original arrangement of the opening of J. S. Bach's Toccata and Fugue in D minor, BWV 565. The composition is in the public domain. This rendition was synthesized note by note in code for the video, so no existing recording was used.
+- **Demo video.** Composed with [HyperFrames](https://github.com/heygen-com/hyperframes) (HeyGen's open-source HTML-to-video framework) and [ffmpeg](https://ffmpeg.org). The title cards use the app's fonts (Cinzel, Manrope and Inter).
 
 ---
 
